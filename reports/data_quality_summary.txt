@@ -1,0 +1,9 @@
+
+DATA QUALITY SUMMARY
+
+Total Funds: 40
+NAV History Scheme Codes: 40
+Matched AMFI Codes: 40
+Missing AMFI Codes: 0
+
+Validation Status: PASSED
